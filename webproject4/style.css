@@ -1,0 +1,69 @@
+/* --- Variables for easy color/font changes --- */
+:root {
+    --bg-color: #f8f4e3;
+    --text-color: #222;
+    --link-color: #8b0000;
+    --max-width: 50em;
+    --body-font: 'Merriweather', serif;
+    --heading-font: 'Playfair Display', serif;
+}
+
+body {
+    font-family: var(--body-font);
+    font-size: 1em;
+    line-height: 1.4em;
+    text-align: left;
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 1em;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Headings */
+h1, h2 {
+    font-family: var(--heading-font);
+    color: var(--link-color);
+}
+
+/* Top navigation */
+header nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    padding: 0;
+}
+header nav a {
+    text-decoration: none;
+    color: var(--link-color);
+}
+
+/* Bottom navigation (Flexbox) */
+footer nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    padding: 0;
+}
+footer nav a {
+    text-decoration: none;
+    color: var(--link-color);
+}
+
+/* Float image styling */
+.float-img {
+    float: left;
+    margin: 0 1em 1em 0;
+    max-width: 200px;
+}
+
+/* Footer text */
+footer {
+    margin-top: 2em;
+    padding-top: 1em;
+    border-top: 1px solid #ccc;
+    font-size: 0.9em;
+    text-align: center;
+}
